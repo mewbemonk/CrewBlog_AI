@@ -1,8 +1,0 @@
-crewai
-langchain
-langchain-community
-duckduckgo-search
-ddgs
-streamlit
-google-generativeai
-langchain-google-genai
